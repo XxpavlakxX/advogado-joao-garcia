@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="João Garcia — Advocacia e Assessoria Jurídica em Gravataí/RS. Direito de Família, Direito do Trabalho, Direito Imobiliário e Contratos.">
+<link rel="icon" href="data:,">
+<title>João Garcia — Advocacia e Assessoria Jurídica | Gravataí/RS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#08101f; --navy2:#0c1628; --panel:#0e1a30; --panel2:#111f38;
+  --gold:#c9a45c; --gold-soft:#e3c98f; --gold-dim:rgba(201,164,92,.45);
+  --ink:#f2ecdf; --muted:#b8b2a4; --faint:#8d96a8; --line:rgba(201,164,92,.22);
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Source Sans 3",-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--navy);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+::selection{background:var(--gold);color:#14100a}
+a{color:var(--gold-soft)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+/* banner demo */
+.demo{background:#050a15;border-bottom:1px solid var(--line);color:var(--muted);
+  font-size:13.5px;text-align:center;padding:9px 18px;letter-spacing:.02em}
+.demo strong{color:var(--gold-soft);font-weight:700}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(8,16,31,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:13px;text-decoration:none;color:var(--ink);min-height:44px}
+.mono{width:42px;height:42px;flex:none;border:1px solid var(--gold);outline:1px solid var(--gold-dim);outline-offset:3px;
+  display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:18px;color:var(--gold-soft);letter-spacing:.06em}
+.brand b{font-family:var(--serif);font-size:21px;font-weight:600;letter-spacing:.04em;display:block;line-height:1.1}
+.brand small{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--faint)}
+nav{display:none;gap:28px}
+nav a{color:var(--muted);text-decoration:none;font-size:15px;font-weight:600;padding:10px 2px}
+nav a:hover{color:var(--gold-soft)}
+.header-cta{display:inline-flex;align-items:center;min-height:44px;padding:9px 18px;border:1px solid var(--gold);
+  color:var(--gold-soft);text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap}
+.header-cta:hover{background:var(--gold);color:#171106}
+@media(min-width:820px){nav{display:flex}}
+@media(max-width:560px){
+  .brand b{font-size:18px;white-space:nowrap}
+  .brand small{letter-spacing:.16em}
+  .mono{width:38px;height:38px;font-size:16px}
+  .header-cta{padding:8px 13px;font-size:14px}
+  .header-cta .long{display:none}
+}
+
+/* hero */
+.hero{position:relative;overflow:hidden;text-align:center;padding:76px 0 68px;
+  background:
+   radial-gradient(720px 380px at 50% -80px, rgba(201,164,92,.16), transparent 65%),
+   linear-gradient(180deg,#0a1426 0%,var(--navy) 100%)}
+.hero::before,.hero::after{content:"";position:absolute;top:0;bottom:0;width:1px;background:linear-gradient(180deg,transparent,var(--gold-dim),transparent)}
+.hero::before{left:6%}.hero::after{right:6%}
+@media(max-width:640px){.hero::before{left:14px}.hero::after{right:14px}}
+.scales{width:64px;height:64px;margin:0 auto 22px;color:var(--gold)}
+.hero .place{font-size:13px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:700;margin:0 0 14px}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(52px,11vw,92px);line-height:1.02;margin:0;letter-spacing:.01em}
+.hero .sub{font-family:var(--serif);font-style:italic;font-size:clamp(21px,4.6vw,29px);color:var(--gold-soft);margin:16px 0 0}
+.rule{display:flex;align-items:center;justify-content:center;gap:14px;margin:34px auto;max-width:420px}
+.rule::before,.rule::after{content:"";height:1px;flex:1;background:var(--gold-dim)}
+.rule span{width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+.hero p.lead{max-width:640px;margin:0 auto;color:var(--muted);font-size:18px}
+.areas-line{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:32px 0 38px;padding:0;list-style:none}
+.areas-line li{border:1px solid var(--line);padding:8px 16px;font-size:14.5px;font-weight:600;color:var(--ink);background:rgba(14,26,48,.55)}
+.hero-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 28px;
+  font-weight:700;font-size:16.5px;text-decoration:none;border:1px solid var(--gold);cursor:pointer;font-family:var(--sans)}
+.btn-gold{background:var(--gold);color:#171106}
+.btn-gold:hover{background:var(--gold-soft)}
+.btn-ghost{background:transparent;color:var(--gold-soft)}
+.btn-ghost:hover{background:rgba(201,164,92,.12)}
+.btn svg{width:20px;height:20px;flex:none}
+[hidden]{display:none!important}
+.btn-whats{background:#22b45e;border-color:#22b45e;color:#07130b}
+.btn-whats:hover{background:#2bd06c;border-color:#2bd06c}
+.whats-float{display:none}
+@media(max-width:760px){
+  .whats-float{position:fixed;right:16px;z-index:30;display:inline-flex;align-items:center;gap:9px;
+    min-height:54px;padding:13px 19px;border-radius:999px;background:#22b45e;color:#07130b;
+    font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.45);
+    bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .whats-float svg{width:24px;height:24px;flex:none}
+  body{padding-bottom:calc(88px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
+
+/* sections */
+section{padding:72px 0}
+section.alt{background:var(--navy2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:680px;margin-bottom:42px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head .num{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:19px}
+.sec-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,6vw,46px);line-height:1.12;margin:6px 0 12px}
+.sec-head p{color:var(--muted);margin:0}
+
+/* sobre */
+.sobre-grid{display:grid;gap:36px}
+@media(min-width:860px){.sobre-grid{grid-template-columns:1.25fr .75fr;gap:56px;align-items:start}}
+.sobre-grid p{color:var(--muted);margin:0 0 18px}
+.sobre-grid p strong{color:var(--ink)}
+.sobre-grid .first::first-letter{font-family:var(--serif);font-size:56px;line-height:.85;float:left;
+  padding:6px 12px 0 0;color:var(--gold)}
+.ficha{border:1px solid var(--line);background:var(--panel);padding:28px}
+.ficha h3{font-family:var(--serif);font-size:24px;margin:0 0 18px;font-weight:600}
+.ficha dl{margin:0}
+.ficha div{display:flex;justify-content:space-between;gap:18px;padding:12px 0;border-top:1px solid rgba(201,164,92,.14)}
+.ficha dt{color:var(--faint);font-size:14px;font-weight:600;letter-spacing:.04em}
+.ficha dd{margin:0;text-align:right;font-weight:600;font-size:15.5px}
+.ficha dd a{text-decoration:none}
+.ficha dd a:hover{text-decoration:underline}
+
+/* áreas */
+.areas-grid{display:grid;gap:18px}
+@media(min-width:760px){.areas-grid{grid-template-columns:1fr 1fr}}
+.area{border:1px solid var(--line);background:linear-gradient(180deg,var(--panel2),var(--panel));padding:32px 30px;position:relative}
+.area::before{content:"";position:absolute;inset:7px;border:1px solid rgba(201,164,92,.13);pointer-events:none}
+.area .roman{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:18px}
+.area h3{font-family:var(--serif);font-weight:600;font-size:30px;margin:4px 0 10px;line-height:1.15}
+.area>p{color:var(--muted);margin:0 0 18px;font-size:16px}
+.area ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.area li{padding-left:22px;position:relative;font-size:15.5px;color:var(--ink)}
+.area li::before{content:"";position:absolute;left:2px;top:11px;width:6px;height:6px;background:var(--gold);transform:rotate(45deg)}
+
+/* como funciona */
+.steps{display:grid;gap:0;counter-reset:step}
+@media(min-width:860px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{padding:26px 4px;border-top:1px solid var(--line);position:relative}
+@media(min-width:860px){.step{padding:30px 24px 6px 0;border-top:none}}
+.step .n{font-family:var(--serif);font-size:52px;line-height:1;color:transparent;
+  -webkit-text-stroke:1px var(--gold);display:block;margin-bottom:14px}
+.step h3{font-family:var(--serif);font-size:24px;font-weight:600;margin:0 0 8px}
+.step p{color:var(--muted);margin:0;font-size:15.5px}
+
+/* diferenciais */
+.difs{display:grid;gap:18px}
+@media(min-width:760px){.difs{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.difs{grid-template-columns:repeat(4,1fr)}}
+.dif{border-top:2px solid var(--gold);background:var(--panel);padding:26px 24px}
+.dif svg{width:30px;height:30px;color:var(--gold);margin-bottom:14px}
+.dif h3{font-family:var(--serif);font-size:23px;font-weight:600;margin:0 0 8px;line-height:1.2}
+.dif p{color:var(--muted);margin:0;font-size:15.5px}
+
+/* faq */
+.faq{max-width:780px;margin:0 auto}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:18px;
+  padding:20px 4px;font-family:var(--serif);font-size:22px;font-weight:600;min-height:52px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-family:var(--sans);font-size:26px;font-weight:400;flex:none}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin:0;padding:0 4px 22px;max-width:680px}
+
+/* contato */
+.contato-grid{display:grid;gap:36px}
+@media(min-width:900px){.contato-grid{grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}}
+.contato-info p{color:var(--muted)}
+.insta-card{border:1px solid var(--line);background:var(--panel);padding:26px;margin-top:24px}
+.insta-card .handle{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--ink)}
+.insta-card p{margin:6px 0 18px;font-size:15.5px}
+.note{font-size:14px;color:var(--faint);border-left:2px solid var(--gold-dim);padding-left:14px;margin-top:22px}
+form{border:1px solid var(--line);background:var(--panel);padding:30px}
+form h3{font-family:var(--serif);font-size:27px;font-weight:600;margin:0 0 6px}
+form .hint{color:var(--muted);font-size:15px;margin:0 0 22px}
+label{display:block;font-weight:700;font-size:14.5px;margin:0 0 7px;letter-spacing:.02em}
+.field{margin-bottom:18px}
+input,select,textarea{width:100%;background:#0a1526;border:1px solid rgba(201,164,92,.32);color:var(--ink);
+  font-family:var(--sans);font-size:16px;padding:13px 14px;min-height:50px;border-radius:0}
+textarea{min-height:118px;resize:vertical;line-height:1.55}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+::placeholder{color:#6d7688}
+.preview{display:none;margin-top:22px;border:1px dashed var(--gold-dim);background:#0a1526;padding:18px}
+.preview.show{display:block}
+.preview h4{margin:0 0 10px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.preview pre{margin:0;white-space:pre-wrap;font-family:var(--sans);font-size:15.5px;line-height:1.6;color:var(--ink)}
+.form-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.form-actions .btn{flex:1 1 200px}
+.copied{display:none;color:var(--gold-soft);font-weight:700;margin-top:14px;font-size:15px}
+.copied.show{display:block}
+
+footer{border-top:1px solid var(--line);padding:44px 0 40px;text-align:center;color:var(--faint);font-size:14.5px}
+footer .fmono{font-family:var(--serif);font-size:24px;color:var(--gold-soft);letter-spacing:.08em}
+footer p{margin:10px auto 0;max-width:620px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo"><strong>Site de demonstração / proposta</strong> — modelo apresentado para avaliação.</div>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#inicio" aria-label="João Garcia — início">
+      <span class="mono" aria-hidden="true">JG</span>
+      <span><b>João Garcia</b><small>Advocacia</small></span>
+    </a>
+    <nav aria-label="Seções do site">
+      <a href="#sobre">Sobre</a>
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#perguntas">Perguntas frequentes</a>
+    </nav>
+    <a class="header-cta" href="https://api.whatsapp.com/send?phone=5551993558645&text=Ol%C3%A1%2C%20Dr.%20Jo%C3%A3o%21%20%F0%9F%91%8B%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.%0A%0A%E2%9A%96%EF%B8%8F%20%C3%81rea%20do%20meu%20caso%3A%0A%F0%9F%93%9D%20Resumo%20r%C3%A1pido%3A" target="_blank" rel="noopener">WhatsApp<span class="long"> · (51) 99355-8645</span></a>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <svg class="scales" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M32 6v40M20 54h24M32 46v8"/>
+        <circle cx="32" cy="6" r="2.4"/>
+        <path d="M10 14h44"/>
+        <path d="M10 14l-6 14h12L10 14Zm44 0l-6 14h12l-6-14Z"/>
+        <path d="M2 28a8 5 0 0 0 16 0M46 28a8 5 0 0 0 16 0"/>
+      </svg>
+      <p class="place">Gravataí · Rio Grande do Sul</p>
+      <h1>João Garcia</h1>
+      <p class="sub">Advocacia e Assessoria Jurídica</p>
+      <div class="rule" aria-hidden="true"><span></span></div>
+      <p class="lead">Orientação jurídica clara e atendimento próximo para você entender os seus direitos e os caminhos possíveis para o seu caso, com sigilo profissional em todas as etapas.</p>
+      <ul class="areas-line">
+        <li>Direito de Família</li>
+        <li>Direito do Trabalho</li>
+        <li>Direito Imobiliário</li>
+        <li>Contratos</li>
+      </ul>
+      <div class="hero-actions">
+        <a class="btn btn-whats" href="https://api.whatsapp.com/send?phone=5551993558645&text=Ol%C3%A1%2C%20Dr.%20Jo%C3%A3o%21%20%F0%9F%91%8B%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.%0A%0A%E2%9A%96%EF%B8%8F%20%C3%81rea%20do%20meu%20caso%3A%0A%F0%9F%93%9D%20Resumo%20r%C3%A1pido%3A" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2Zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></svg>Agendar pelo WhatsApp</a>
+        <a class="btn btn-gold" href="#contato">Descrever o meu caso</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/advogadojoaogarcia/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+          @advogadojoaogarcia
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="num">I.</span>
+        <h2>Sobre o escritório</h2>
+      </div>
+      <div class="sobre-grid">
+        <div>
+          <p class="first"><strong>João Garcia</strong> atua com advocacia e assessoria jurídica em <strong>Gravataí/RS</strong>, atendendo pessoas e empresas nas áreas de Direito de Família, Direito do Trabalho, Direito Imobiliário e Contratos.</p>
+          <p>O trabalho começa pela escuta: entender a situação, analisar os documentos e explicar, em linguagem simples, quais são os direitos envolvidos e as alternativas disponíveis — seja um acordo, uma negociação ou uma medida judicial.</p>
+          <p>Cada caso é tratado de forma individual, com sigilo profissional e acompanhamento próximo, para que você saiba em que etapa o seu assunto está e quais são os próximos passos.</p>
+        </div>
+        <aside class="ficha" aria-label="Informações do escritório">
+          <h3>Informações</h3>
+          <dl>
+            <div><dt>Advogado</dt><dd>João Garcia</dd></div>
+            <div><dt>Atuação</dt><dd>Advocacia e assessoria jurídica</dd></div>
+            <div><dt>Cidade</dt><dd>Gravataí/RS</dd></div>
+            <div><dt>Atendimento</dt><dd>Presencial e on-line</dd></div>
+            <div><dt>WhatsApp</dt><dd><a href="https://api.whatsapp.com/send?phone=5551993558645&text=Ol%C3%A1%2C%20Dr.%20Jo%C3%A3o%21%20%F0%9F%91%8B%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.%0A%0A%E2%9A%96%EF%B8%8F%20%C3%81rea%20do%20meu%20caso%3A%0A%F0%9F%93%9D%20Resumo%20r%C3%A1pido%3A" target="_blank" rel="noopener">(51) 99355-8645</a></dd></div>
+            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/advogadojoaogarcia/" target="_blank" rel="noopener">@advogadojoaogarcia</a></dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÁREAS -->
+  <section id="areas" class="alt">
+    <div class="wrap">
+      <div class="sec-head center">
+        <span class="num">II.</span>
+        <h2>Áreas de atuação</h2>
+        <p>Assessoria e representação nas seguintes áreas. Se o seu caso não estiver listado, descreva a situação no formulário de contato para uma primeira orientação.</p>
+      </div>
+      <div class="areas-grid">
+        <article class="area">
+          <span class="roman">i.</span>
+          <h3>Direito de Família</h3>
+          <p>Questões familiares envolvem decisões delicadas. A orientação busca soluções equilibradas, sempre considerando o bem-estar de todos os envolvidos, em especial o das crianças.</p>
+          <ul>
+            <li>Divórcio consensual e litigioso</li>
+            <li>Guarda e regulamentação de visitas</li>
+            <li>Pensão alimentícia</li>
+            <li>Inventário e partilha de bens</li>
+          </ul>
+        </article>
+        <article class="area">
+          <span class="roman">ii.</span>
+          <h3>Direito do Trabalho</h3>
+          <p>Análise da relação de trabalho e dos direitos previstos na legislação trabalhista, tanto para trabalhadores quanto para empregadores.</p>
+          <ul>
+            <li>Verbas rescisórias</li>
+            <li>Horas extras e adicional noturno</li>
+            <li>Reconhecimento de vínculo empregatício</li>
+            <li>Assédio moral e condições de trabalho</li>
+          </ul>
+        </article>
+        <article class="area">
+          <span class="roman">iii.</span>
+          <h3>Direito Imobiliário</h3>
+          <p>Segurança jurídica nas operações com imóveis, da análise da documentação à regularização da propriedade.</p>
+          <ul>
+            <li>Compra e venda de imóveis</li>
+            <li>Contratos de locação</li>
+            <li>Usucapião</li>
+            <li>Regularização de imóveis</li>
+          </ul>
+        </article>
+        <article class="area">
+          <span class="roman">iv.</span>
+          <h3>Contratos</h3>
+          <p>Um contrato bem redigido evita conflitos futuros. Assessoria na elaboração e na revisão de instrumentos para pessoas e empresas.</p>
+          <ul>
+            <li>Elaboração de contratos</li>
+            <li>Revisão e análise de cláusulas</li>
+            <li>Contratos de prestação de serviços</li>
+            <li>Orientação antes da assinatura</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="atendimento">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="num">III.</span>
+        <h2>Como funciona o atendimento</h2>
+        <p>Um caminho simples e transparente, do primeiro contato ao acompanhamento do caso.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="n" aria-hidden="true">1</span>
+          <h3>Primeira conversa</h3>
+          <p>Você conta a sua situação, presencialmente em Gravataí ou on-line, e tira as primeiras dúvidas.</p>
+        </div>
+        <div class="step">
+          <span class="n" aria-hidden="true">2</span>
+          <h3>Análise dos documentos</h3>
+          <p>Os documentos do caso são examinados para compreender os fatos e os direitos envolvidos.</p>
+        </div>
+        <div class="step">
+          <span class="n" aria-hidden="true">3</span>
+          <h3>Orientação clara</h3>
+          <p>Você recebe a explicação dos caminhos possíveis, dos prazos e do que esperar de cada alternativa.</p>
+        </div>
+        <div class="step">
+          <span class="n" aria-hidden="true">4</span>
+          <h3>Acompanhamento</h3>
+          <p>Definida a estratégia, o caso é acompanhado de perto, com sigilo profissional e atualizações sobre cada etapa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="alt" aria-label="Diferenciais do atendimento">
+    <div class="wrap">
+      <div class="sec-head center">
+        <span class="num">IV.</span>
+        <h2>Um atendimento pensado para você</h2>
+      </div>
+      <div class="difs">
+        <div class="dif">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1.4-3.4 4.2-5 7.5-5s6.1 1.6 7.5 5"/></svg>
+          <h3>Atendimento humanizado</h3>
+          <p>Escuta atenta e respeito pela sua história, sem pressa e sem julgamentos.</p>
+        </div>
+        <div class="dif">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><circle cx="12" cy="15.2" r="1.4"/></svg>
+          <h3>Sigilo profissional</h3>
+          <p>Tudo o que você compartilhar é protegido pelo sigilo previsto no Estatuto da Advocacia.</p>
+        </div>
+        <div class="dif">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5.5h16v10H9l-5 4v-14Z"/><path d="M8 9.5h8M8 12.5h5"/></svg>
+          <h3>Linguagem clara</h3>
+          <p>Explicações diretas, sem juridiquês, para você decidir com segurança.</p>
+        </div>
+        <div class="dif">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-6.5-5.3-6.5-10.2A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.8C18.5 15.7 12 21 12 21Z"/><circle cx="12" cy="10.6" r="2.3"/></svg>
+          <h3>Presencial e on-line</h3>
+          <p>Atendimento em Gravataí/RS e também por videochamada, conforme a sua necessidade.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="perguntas">
+    <div class="wrap">
+      <div class="sec-head center">
+        <span class="num">V.</span>
+        <h2>Perguntas frequentes</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Como agendo uma primeira conversa?</summary>
+          <p>Chame no WhatsApp <a href="https://api.whatsapp.com/send?phone=5551993558645&text=Ol%C3%A1%2C%20Dr.%20Jo%C3%A3o%21%20%F0%9F%91%8B%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.%0A%0A%E2%9A%96%EF%B8%8F%20%C3%81rea%20do%20meu%20caso%3A%0A%F0%9F%93%9D%20Resumo%20r%C3%A1pido%3A" target="_blank" rel="noopener">(51) 99355-8645</a>, envie uma mensagem pelo Instagram <a href="https://www.instagram.com/advogadojoaogarcia/" target="_blank" rel="noopener">@advogadojoaogarcia</a> ou preencha o formulário abaixo com um resumo do caso. A partir do primeiro contato, são combinados o melhor dia, horário e formato do atendimento: presencial em Gravataí ou on-line.</p>
+        </details>
+        <details>
+          <summary>Quais documentos devo levar ou enviar?</summary>
+          <p>Depende do caso. Em geral, documento de identidade e tudo o que tiver relação com a situação: contratos, notificações, holerites, certidões ou decisões anteriores. Se tiver dúvida, envie o que tiver em mãos — na primeira conversa é indicada a documentação complementar, se necessária.</p>
+        </details>
+        <details>
+          <summary>O atendimento pode ser totalmente on-line?</summary>
+          <p>Sim. A primeira conversa, a análise de documentos e o acompanhamento podem ser feitos por videochamada e troca de documentos digitais, o que facilita para quem mora fora de Gravataí ou tem a rotina corrida.</p>
+        </details>
+        <details>
+          <summary>Quanto tempo leva o meu caso?</summary>
+          <p>Os prazos variam conforme a área e a complexidade: acordos e contratos tendem a ser mais rápidos, enquanto processos judiciais dependem do andamento no tribunal. Na orientação inicial, você recebe uma estimativa realista das etapas e dos prazos envolvidos.</p>
+        </details>
+        <details>
+          <summary>As informações que eu compartilhar ficam em sigilo?</summary>
+          <p>Sim. O sigilo profissional é um dever previsto no Estatuto da Advocacia (Lei nº 8.906/1994) e protege tudo o que é compartilhado com o advogado, desde a primeira conversa.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="num">VI.</span>
+        <h2>Entre em contato</h2>
+        <p>Chame direto no WhatsApp ou descreva brevemente o seu caso no formulário: a mensagem fica pronta para enviar.</p>
+      </div>
+      <div class="contato-grid">
+        <div class="contato-info">
+          <p>O contato principal é pelo WhatsApp. Toque no botão e conte, em poucas linhas, qual é a sua situação — a mensagem já vai começada para você.</p>
+          <div class="insta-card">
+            <div class="handle">(51) 99355-8645</div>
+            <p>WhatsApp do escritório · João Garcia · Gravataí/RS</p>
+            <a class="btn btn-whats" href="https://api.whatsapp.com/send?phone=5551993558645&text=Ol%C3%A1%2C%20Dr.%20Jo%C3%A3o%21%20%F0%9F%91%8B%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.%0A%0A%E2%9A%96%EF%B8%8F%20%C3%81rea%20do%20meu%20caso%3A%0A%F0%9F%93%9D%20Resumo%20r%C3%A1pido%3A" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2Zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></svg>Chamar no WhatsApp</a>
+          </div>
+          <div class="insta-card">
+            <div class="handle">@advogadojoaogarcia</div>
+            <p>João Garcia · Advocacia e Assessoria Jurídica · Gravataí/RS</p>
+            <a class="btn btn-gold" href="https://www.instagram.com/advogadojoaogarcia/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+              Abrir o Instagram
+            </a>
+          </div>
+          <p class="note">Tudo o que você compartilhar é protegido pelo sigilo profissional previsto no Estatuto da Advocacia, desde a primeira mensagem.</p>
+        </div>
+
+        <form id="form-contato" novalidate>
+          <h3>Monte a sua mensagem</h3>
+          <p class="hint">Preencha os campos e gere a mensagem: você pode enviá-la direto pelo WhatsApp do escritório ou copiar o texto. Nada é enviado automaticamente.</p>
+          <div class="field">
+            <label for="nome">Seu nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Como você se chama?">
+          </div>
+          <div class="field">
+            <label for="area">Área do caso</label>
+            <select id="area" name="area">
+              <option value="Direito de Família">Direito de Família</option>
+              <option value="Direito do Trabalho">Direito do Trabalho</option>
+              <option value="Direito Imobiliário">Direito Imobiliário</option>
+              <option value="Contratos">Contratos</option>
+              <option value="Outro assunto">Outro assunto / não sei</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="resumo">Resumo do caso</label>
+            <textarea id="resumo" name="resumo" placeholder="Conte, em poucas linhas, o que aconteceu e o que você precisa."></textarea>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-gold" type="submit">Gerar mensagem</button>
+            <a class="btn btn-whats" id="btn-whats-form" href="https://api.whatsapp.com/send?phone=5551993558645&text=Ol%C3%A1%2C%20Dr.%20Jo%C3%A3o%21%20%F0%9F%91%8B%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.%0A%0A%E2%9A%96%EF%B8%8F%20%C3%81rea%20do%20meu%20caso%3A%0A%F0%9F%93%9D%20Resumo%20r%C3%A1pido%3A" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2Zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></svg>Enviar pelo WhatsApp</a>
+            <button class="btn btn-ghost" type="button" id="btn-copiar" hidden>Copiar mensagem</button>
+          </div>
+          <div class="preview" id="preview" aria-live="polite">
+            <h4>Mensagem pronta</h4>
+            <pre id="preview-texto"></pre>
+          </div>
+          <p class="copied" id="copiado">Mensagem copiada. Agora é só colar na conversa do WhatsApp ou do Instagram.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fmono">JG</div>
+    <p><strong style="color:var(--ink)">João Garcia — Advocacia e Assessoria Jurídica</strong><br>Gravataí/RS · WhatsApp <a href="https://api.whatsapp.com/send?phone=5551993558645&text=Ol%C3%A1%2C%20Dr.%20Jo%C3%A3o%21%20%F0%9F%91%8B%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.%0A%0A%E2%9A%96%EF%B8%8F%20%C3%81rea%20do%20meu%20caso%3A%0A%F0%9F%93%9D%20Resumo%20r%C3%A1pido%3A" target="_blank" rel="noopener">(51) 99355-8645</a> · <a href="https://www.instagram.com/advogadojoaogarcia/" target="_blank" rel="noopener">@advogadojoaogarcia</a></p>
+    <p>Conteúdo meramente informativo, conforme as regras de publicidade da advocacia. Nenhuma informação desta página constitui promessa de resultado; cada caso deve ser analisado individualmente.</p>
+    <p>Site de demonstração/proposta.</p>
+  </div>
+</footer>
+
+<a class="whats-float" href="https://api.whatsapp.com/send?phone=5551993558645&text=Ol%C3%A1%2C%20Dr.%20Jo%C3%A3o%21%20%F0%9F%91%8B%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.%0A%0A%E2%9A%96%EF%B8%8F%20%C3%81rea%20do%20meu%20caso%3A%0A%F0%9F%93%9D%20Resumo%20r%C3%A1pido%3A" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp (51) 99355-8645"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2Zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></svg>WhatsApp</a>
+
+<script>
+(function(){
+  var form=document.getElementById('form-contato');
+  var preview=document.getElementById('preview');
+  var previewTexto=document.getElementById('preview-texto');
+  var btnCopiar=document.getElementById('btn-copiar');
+  var btnWhatsForm=document.getElementById('btn-whats-form');
+  var copiado=document.getElementById('copiado');
+  var mensagem='';
+
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nome=document.getElementById('nome').value.trim();
+    var area=document.getElementById('area').value;
+    var resumo=document.getElementById('resumo').value.trim();
+    var linhas=['Olá, Dr. João! 👋 Vim pelo site e gostaria de agendar uma consulta.'];
+    if(nome){linhas.push('Meu nome é '+nome+'.');}
+    linhas.push('');
+    linhas.push('⚖️ Área do meu caso: '+area);
+    if(resumo){linhas.push('📝 Resumo rápido: '+resumo);}
+    linhas.push('Poderia me orientar sobre os próximos passos? Obrigado(a).');
+    mensagem=linhas.join('\n');
+    previewTexto.textContent=mensagem;
+    preview.classList.add('show');
+    btnCopiar.hidden=false;
+    btnWhatsForm.href='https://api.whatsapp.com/send?phone=5551993558645&text='+encodeURIComponent(mensagem);
+    btnWhatsForm.hidden=false;
+    copiado.classList.remove('show');
+    preview.scrollIntoView({behavior:'smooth',block:'nearest'});
+  });
+
+  btnCopiar.addEventListener('click',function(){
+    function done(){copiado.classList.add('show');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mensagem).then(done,function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=mensagem;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(err){}
+      document.body.removeChild(ta);
+    }
+  });
+})();
+</script>
+</body>
+</html>
